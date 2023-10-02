@@ -23,7 +23,7 @@ This page is here to explain the problem flow that this tool aims to solve as we
 
     PE: "I've just closed on a farm in the countryside, this is my two-weeks notice"
 
-## Problem Summary: Platform engineering is currently a mess of manual processes and awkward shimming to successfully integrate the platform, the apps, and the opinions created to bridge the gap between the two.
+**Problem Summary**: Platform engineering is currently a mess of manual processes and awkward shimming to successfully integrate the platform, the apps, and the opinions created to bridge the gap between the two.
 
 # MVP Solution Goals
 1. Create and implement a specification for devs to define some common manual prerequisite steps their apps need handled for them
