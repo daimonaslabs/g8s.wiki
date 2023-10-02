@@ -27,11 +27,15 @@ This page is here to explain the problem flow that this tool aims to solve as we
 
 # MVP Solution Goals
 1. Create and implement a specification for devs to define some common manual prerequisite steps their apps need handled for them
-2. Create and implement a specification for platform engineers to define how these steps are solved on their platform
-3. Make this easy to integrate with Helm
+2. Make this easy to integrate with Helm
 
 # Technical Requirements
 1. Written in Go
 2. K8s-native
 3. Single configuration file for devs to specify what steps need to be done
-4. Single configuration file for platform engineers to specify how the cluster handles these steps
+4. Integrate with Helm and leverage its features as-is
+
+# Long-term Vision Goals
+1. Create modular plugin framework so PEs can configure how different steps are solved and define their own
+    * Allow creation of root module which all others inherit
+2. Make it easy for devs / apps to discover and use these opinions
