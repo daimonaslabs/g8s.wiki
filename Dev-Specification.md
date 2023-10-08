@@ -1,34 +1,56 @@
 This is the user-facing specification for devs to leverage.
 
-#### Secrets
-Some kind of sensitive key that is used for some kind of authentication.
-* Type
-    * Password
-    * PGP
-        * Name
-        * Address
-        * Email
-    * SSH
-    * TLS
-        * Hostname
+#### Gates
+Where all gates are defined.
+* id
+    * Must be unique.
+* type
+    * password
+    * pgp
+    * ssh
+    * tls
 
+#### password
+Configuration options for a password gate.
+* id
+    * Must match a password gate defined in the `gates` block.
+* length
+
+#### pgp
+Configuration options for a PGP gate.
+* id
+    * Must match a PGP gate defined in the `gates` block.
+* name
+* address
+* email
+
+#### ssh
+Configuration options for an SSH gate.
+* id
+    * Must match an SSH gate defined in the `gates` block.
+
+#### tls
+Configuration options for a TLS gate.
+* id
+    * Must match an TLS gate defined in the `gates` block.
+* hostname
 
 # Example MVP YAML
 ```yaml
-secrets:
+gates:
   - id: DBPass
     type: password
   - id: MyPGPKey
     type: pgp
+
+password:
+  - id: DBPass
+    length: 64
 
 pgp:
   - id: MyPGPKey
     name: Riley
     address: 123 Fake St.
     email: g8@gmail.com
-
-password:
-  - id: DBPass
-    length: 64
 ```
 
