@@ -16,7 +16,19 @@ Some kind of sensitive key that is used for some kind of authentication.
 # Example MVP YAML
 ```yaml
 secrets:
-  - type: password
-  - type: tls
+  - id: DBPass
+    type: password
+  - id: MyPGPKey
+    type: pgp
+
+pgp:
+  - id: MyPGPKey
+    name: Riley
+    address: 123 Fake St.
+    email: g8@gmail.com
+
+password:
+  - id: DBPass
+    length: 64
 ```
 
