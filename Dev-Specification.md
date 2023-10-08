@@ -38,7 +38,7 @@ Configuration options for a TLS gate.
 # Example MVP YAML
 ```yaml
 gates:
-  - id: DBPass
+  - id: MyPass
     type: password
   - id: MyPGPKey
     type: pgpKey
@@ -48,7 +48,7 @@ gates:
     type: tlsCert
 
 passwords:
-  - id: DBPass
+  - id: MyPass
     length: 64
 
 pgpKeys:
