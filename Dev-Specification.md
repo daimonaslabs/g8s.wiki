@@ -1,15 +1,5 @@
 This is the user-facing specification for devs to leverage.
 
-#### gates
-Where all gates are defined.
-* id
-    * Must be unique.
-* type
-    * password
-    * pgpKey
-    * sshKey
-    * tlsCert
-
 #### passwords
 Configuration options for a password gate.
 * id
@@ -37,16 +27,6 @@ Configuration options for a TLS gate.
 
 # Example MVP YAML
 ```yaml
-gates:
-  - id: MyPass
-    type: password
-  - id: MyPGPKey
-    type: pgpKey
-  - id: MySSHKey
-    type: sshKey
-  - id: MyTLSCert
-    type: tlsCert
-
 passwords:
   - id: MyPass
     length: 64
