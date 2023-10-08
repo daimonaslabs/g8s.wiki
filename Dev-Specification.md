@@ -1,6 +1,6 @@
 This is the user-facing specification for devs to leverage.
 
-#### Gates
+#### gates
 Where all gates are defined.
 * id
     * Must be unique.
