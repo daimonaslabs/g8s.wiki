@@ -5,8 +5,12 @@ Some kind of sensitive key that is used for some kind of authentication.
 * Type
     * Password
     * PGP
+        * Name
+        * Address
+        * Email
     * SSH
     * TLS
+        * Hostname
 
 
 # Example MVP YAML
