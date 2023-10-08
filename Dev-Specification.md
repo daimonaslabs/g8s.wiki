@@ -6,17 +6,17 @@ Where all gates are defined.
     * Must be unique.
 * type
     * password
-    * pgp
-    * ssh
-    * tls
+    * pgpKey
+    * sshKey
+    * tlsCert
 
-#### password
+#### passwords
 Configuration options for a password gate.
 * id
     * Must match a password gate defined in the `gates` block.
 * length
 
-#### pgp
+#### pgpKeys
 Configuration options for a PGP gate.
 * id
     * Must match a PGP gate defined in the `gates` block.
@@ -24,12 +24,12 @@ Configuration options for a PGP gate.
 * address
 * email
 
-#### ssh
+#### sshKeys
 Configuration options for an SSH gate.
 * id
     * Must match an SSH gate defined in the `gates` block.
 
-#### tls
+#### tlsCerts
 Configuration options for a TLS gate.
 * id
     * Must match an TLS gate defined in the `gates` block.
