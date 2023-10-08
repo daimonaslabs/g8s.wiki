@@ -41,16 +41,26 @@ gates:
   - id: DBPass
     type: password
   - id: MyPGPKey
-    type: pgp
-
-password:
+    type: pgpKey
+  - id: MySSHKey
+    type: sshKey
+  - id: MyTLSCert
+    type: tlsCert
+passwords:
   - id: DBPass
     length: 64
 
-pgp:
+pgpKeys:
   - id: MyPGPKey
     name: Riley
     address: 123 Fake St.
     email: g8@gmail.com
+
+sshKeys:
+  - id: MySSHKey
+
+tlsCerts:
+  - id: MyTLSCert
+    hostname: "g8.com"
 ```
 
