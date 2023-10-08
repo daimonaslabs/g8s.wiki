@@ -46,6 +46,7 @@ gates:
     type: sshKey
   - id: MyTLSCert
     type: tlsCert
+
 passwords:
   - id: DBPass
     length: 64
