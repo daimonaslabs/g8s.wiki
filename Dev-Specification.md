@@ -3,13 +3,11 @@ This is the user-facing specification for devs to leverage.
 #### passwords
 Configuration options for a password gate.
 * id
-    * Must match a password gate defined in the `gates` block.
 * length
 
 #### pgpKeys
 Configuration options for a PGP gate.
 * id
-    * Must match a PGP gate defined in the `gates` block.
 * name
 * address
 * email
@@ -17,12 +15,10 @@ Configuration options for a PGP gate.
 #### sshKeys
 Configuration options for an SSH gate.
 * id
-    * Must match an SSH gate defined in the `gates` block.
 
 #### tlsCerts
 Configuration options for a TLS gate.
 * id
-    * Must match a TLS gate defined in the `gates` block.
 * hostname
 
 # Example MVP YAML
