@@ -22,7 +22,7 @@ Configuration options for an SSH gate.
 #### tlsCerts
 Configuration options for a TLS gate.
 * id
-    * Must match an TLS gate defined in the `gates` block.
+    * Must match a TLS gate defined in the `gates` block.
 * hostname
 
 # Example MVP YAML
