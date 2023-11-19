@@ -27,6 +27,10 @@ passwords:
 tlsCerts:
   - name: MyTLSCert
     hostname: "g8s.com"
+
+tlsCAs:
+  - name: MyTLSCA
+    hostname: "g8s.com"
 ```
 
 # Future types?
