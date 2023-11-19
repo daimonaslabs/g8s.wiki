@@ -25,11 +25,11 @@ passwords:
     length: 64
 
 tlsCerts:
-  - name: MyTLSCert
+  - name: MyCert
     hostname: "g8s.com"
 
 tlsCAs:
-  - name: MyTLSCA
+  - name: MyCA
     hostname: "g8s.com"
 ```
 
