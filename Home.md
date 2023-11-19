@@ -1,1 +1,1 @@
-Welcome to the g8 wiki!
+Welcome to the g8s wiki!
