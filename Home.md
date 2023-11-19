@@ -1,1 +1,3 @@
 Welcome to the g8s wiki!
+
+This is starting as a personal project of mine to create a tool that I believe will be useful. I will use this wiki to lay out my train of thought and goals of the project, since this is where the code is I might as well put everything here out in the open. If this project piques your interest I would love to hear your thoughts! My goal is to make something useful, so input and ideas are always welcome.
