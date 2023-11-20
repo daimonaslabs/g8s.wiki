@@ -1,5 +1,3 @@
-Welcome to the g8s wiki!
-
 This page is here to explain the problem flow that this tool aims to solve as well as the minimum viable goals and requirements in terms of functionality that it hopes to achieve in order to solve those problems.
 
 # Problem Description
