@@ -1,20 +1,11 @@
-This page is here to explain the problem flow that this tool aims to solve as well as the minimum viable goals and requirements in terms of functionality that it hopes to achieve in order to solve those problems.
-
 # Problem Description
-Platform engineers often have to install apps into clusters manually, whether it be part of a bootstrap process in production or locally in a dev environment just to try it out. But before you get to the `helm install`, there are always prerequisite steps that must be done first, often (but not exclusively) consisting of steps like:
-
-* `kubectl create namespace`
-* `kubectl create secret ...`
-* creating and/or inserting passwords, tokens, or other kinds of keys into the values file
-
-Then you can try the `helm install` and see if it works. This example may not seem like much, but some apps may have more complicated steps to be done first, and being a manual process means it is inherently susceptible to human error. Wouldn't it be nice to have a way to capture those prerequisite steps in a declarative manner that can be executed in one command, as opposed to capturing it in a bash script, CI engine, or just having to RTFM?
+Platform engineers often have to install apps into clusters manually, whether it be part of a bootstrap process in production or locally in a dev environment just to try it out. But before you get to the `helm install`, there are often prerequisite steps that must be done first, with one of the most common ones being to create a Secret containing a password, token, certificate, or other type of credential. When I'm just checking out a new app and just want to get one running locally I don't really care what these secrets are, just that they exist so the app can run and I can start tinkering with the app itself. This project aims to make this process a little easier, to collapse down all prerequisite steps involving Secret creation into declarative two-step process (define then deploy).
 
 # Goal
-Create a tool which defines manual steps that commonly precede application deployments in a declarative way, so that apps can be truly deployed with a single command after all said steps are defined once.
+Make a tool which creates the kind of Secret objects that commonly precede application deployments in a declarative way and stores them in the cluster for me, so that I don't have to remember where I saved a text file or stuck a post-it note.
 
 # MVP Goals
-1. Create and implement a specification which defines and executes some common manual prerequisite steps which apps depend on for deployment
-2. Make this easy to integrate with Helm
+1. Create and implement a specification which defines and executes some common secret creation prerequisite steps which apps depend on for deployment
 
 # Technical Requirements
 1. Written in Go
@@ -23,6 +14,7 @@ Create a tool which defines manual steps that commonly precede application deplo
 4. Integrate with Helm and leverage its features as-is
 
 # Long-term Vision Goals
-1. Create generic type so platform engineers can define their own prerequisite steps
-2. Allow creation of a root module which all others inherit
-3. Make it easy for devs / apps to discover and reuse these steps or the output from them
+1. Make it easy to integrate with Helm for a true 1-step install process
+2. Create generic type so platform engineers can define their own prerequisite steps
+3. Allow creation of a root module which all others inherit
+4. Make it easy for devs / apps to discover and reuse these steps or the output from them
