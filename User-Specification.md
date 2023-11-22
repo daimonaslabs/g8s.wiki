@@ -7,13 +7,14 @@ This is the specification for users to leverage.
 * name
 * length
 
-#### tlsCerts
+#### pgpKeys
 * name
-* hostname
+* entityname
+* address
+* email
 
-#### tlsCAs
+#### sshKeys
 * name
-* hostname
 
 # Example MVP YAML
 ```yaml
@@ -24,21 +25,21 @@ passwords:
   - name: MyPass
     length: 64
 
-tlsCerts:
-  - name: MyCert
-    hostname: "g8s.com"
+pgpKeys:
+  - name: MyPGPKey
+    entityname: "Riley"
+    address: "123 Fake St"
+    email: g8s@gmail.com
 
-tlsCAs:
-  - name: MyCA
-    hostname: "g8s.com"
+sshKeys:
+  - name: MySSHKey
 ```
 
 # Future types?
-#### pgpKeys
+#### tlsCerts
 * name
-* entityname
-* address
-* email
+* hostname
 
-#### sshKeys
+#### tlsCAs
 * name
+* hostname
