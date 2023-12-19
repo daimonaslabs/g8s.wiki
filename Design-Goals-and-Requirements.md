@@ -5,7 +5,11 @@ Admins often have to install apps into clusters manually, whether it be part of 
 Make a tool which creates the kind of Secret objects that commonly precede application deployments in a declarative way and stores them in the cluster for me, so that I don't have to remember where I saved a text file or stuck a post-it note.
 
 # MVP Goals
-1. Create and implement a specification which defines and executes some common secret creation prerequisite steps which apps depend on for deployment
+1. Create and implement a specification which defines and executes some common secret creation prerequisite steps which apps depend on for deployment ("gates"):
+    - Passwords
+    - SSH Keys
+2. Built-in rotation capability and history recording
+3. CLI with `create` and `rotate` commands
 
 # Technical Requirements
 1. Written in Go
