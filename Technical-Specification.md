@@ -12,7 +12,9 @@ This is the technical specification for K8s objects.
 ```
 - bitsize: int # only used if keytype == 'rsa'
 - keytype: string # one of 'rsa' or 'ed25519'
-- passphrase: string
+- passphrase:
+    length: int
+    characterset: string
 ```
 
 # Future types?
