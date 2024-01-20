@@ -5,19 +5,24 @@ Admins often have to install apps into clusters manually, whether it be part of 
 Make a tool which creates the kind of Secret objects that commonly precede application deployments in a declarative way and stores them in the cluster for me, so that I don't have to remember where I saved a text file or stuck a post-it note.
 
 # MVP Goals
-1. Create and implement a specification which defines and executes some common secret creation prerequisite steps which apps depend on for deployment ("gates"):
+1. Create and implement a specification which defines and executes some common secret creation prerequisite steps which apps depend on for deployment ("generators for gates"):
     - Passwords
     - SSH Keys
-2. Built-in rotation capability and history recording
-3. CLI with `create` and `rotate` commands
+2. Mechanism for admins to determine which apps are allowed to access certain values
+    - Allowlist
+3. Mechanism for apps to gain access to these values
+    - Gates:
+      - ClusterRole
+    Allowlist:
+      - MutatingAdmissionWebhook
+      - ClusterRoleBinding
 
 # Technical Requirements
 1. Written in Go
 2. K8s-native
-3. Single configuration file to specify what objects to create
 
-# Long-term Vision Goals
-1. Make it easy to integrate with Helm for a true 1-step install process
-2. Create generic type so admins can define their own prerequisite steps
-3. Allow creation of a root module which all others inherit
-4. Make it easy for devs / apps to discover and reuse these steps or the output from them
+# Long-term Vision/Goals
+* Generic/pluggable generator backend, e.g. allow for user input, pull value from Vault, etc
+* Generic gate type so admins can define their own
+* Make it easy to integrate with Helm for a true 1-step install process
+* Allow creation of a root gate which all others inherit
