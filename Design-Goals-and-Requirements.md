@@ -8,9 +8,9 @@ Make a tool which creates the kind of Secret objects that commonly precede appli
 1. Create and implement a specification which defines and executes some common secret creation prerequisite steps which apps depend on for deployment ("generators for gates"):
     - Passwords
     - SSH Keys
-2. Mechanism for admins to determine which apps are allowed to access certain values
+2. Mechanism for admins to determine which apps are allowed to access certain values:
     - Allowlist
-3. Mechanism for apps to gain access to these values
+3. Mechanism for apps to gain access to these values:
     - Gates:
       - Secret
       - ClusterRole
