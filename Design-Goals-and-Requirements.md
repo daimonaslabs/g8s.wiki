@@ -23,7 +23,7 @@ Make a tool which creates the kind of Secret objects that commonly precede appli
 2. K8s-native
 
 # Long-term Vision/Goals
-* Generic/pluggable generator backend, e.g. allow for user input, pull value from Vault, etc
+* Generic/pluggable generator backend, e.g. allow for user input, existing Secret, pull value from Vault, etc
 * Generic gate type so admins can define their own
 * Make it easy to integrate with Helm for a true 1-step install process
 * Allow creation of a root gate which all others inherit
