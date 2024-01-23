@@ -12,9 +12,6 @@ This is the technical specification for K8s objects.
 ```
 - bitsize: int # only used if keytype == 'rsa'
 - keytype: string # one of 'rsa' or 'ed25519'
-- passphrase:
-    length: int
-    characterset: string
 ```
 
 #### Backing types
