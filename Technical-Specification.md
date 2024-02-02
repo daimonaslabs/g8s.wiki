@@ -40,6 +40,7 @@ gate2:
 ```
 #### Backing types
 * MutatingAdmissionWebhook to mutate Pod spec and inject values as env vars
+* Service pointing to MAW
 * ClusterRoleBinding to bind ClusterRole to ServiceAccount
 
 # Future types?
