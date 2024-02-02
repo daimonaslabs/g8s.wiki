@@ -26,15 +26,19 @@ gates:
   - name: "mygate"
     users:
       - $namespace1
-      - ...
-    selector:
-      - $key: $value
+        - kind: $kind (deployment, statefulset, daemonset)
+          name: $name
 ```
 #### Backing types
 * MutatingAdmissionWebhook to mutate Pod spec and inject values as env vars
 * ClusterRoleBinding to bind ClusterRole to ServiceAccount
 
 # Future types?
+#### Hostname
+```
+- hostname
+```
+
 #### TLSCert
 ```
 - name
