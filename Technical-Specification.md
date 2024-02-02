@@ -22,11 +22,21 @@ This is the technical specification for K8s objects.
 ## Admin-facing types
 ### Allowlist
 ```
-gates:
-  - name: "mygate"
-    - $namespace1
-      - kind: $kind (deployment, statefulset, daemonset)
-        name: $name
+---
+gate1:
+  - namespaces:
+      test:
+        - kind: deployment
+          name: name1
+          containers:
+            - one
+      other:
+        - kind: deployment
+          name: name1
+          containers:
+            - one
+gate2:
+  ...
 ```
 #### Backing types
 * MutatingAdmissionWebhook to mutate Pod spec and inject values as env vars
