@@ -24,10 +24,9 @@ This is the technical specification for K8s objects.
 ```
 gates:
   - name: "mygate"
-    users:
-      - $namespace1
-        - kind: $kind (deployment, statefulset, daemonset)
-          name: $name
+    - $namespace1
+      - kind: $kind (deployment, statefulset, daemonset)
+        name: $name
 ```
 #### Backing types
 * MutatingAdmissionWebhook to mutate Pod spec and inject values as env vars
