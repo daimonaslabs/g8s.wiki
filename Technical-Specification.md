@@ -39,11 +39,23 @@ gate2:
   ...
 ```
 #### Backing types
-* MutatingAdmissionWebhook to mutate Pod spec and inject values as env vars
-* Service pointing to MAW
-* ClusterRoleBinding to bind ClusterRole to ServiceAccount
+* ClusterRoleBinding
+
+#### How it works
+- When Allowlist is updated: 
+    1. If Gate does not exist, it will create it
+    2. If Gate has rules for multiple namespaces, propagate backend Secret to them
+- MAW parses Allowlist and uses it as source of truth when determining how to mutate a Pod on creation:
+    - Mutation adds new Volume & VolumeMount at `/` because that's the only path guaranteed to exist in every Pod
+    - Create ClusterRoleBinding to bind ClusterRole to ServiceAccount defined in Pod Spec
 
 # Future types?
+#### ExistingSecret
+```
+- name
+- namespace
+```
+
 #### Hostname
 ```
 - hostname
