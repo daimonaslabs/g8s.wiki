@@ -43,7 +43,6 @@ gate2:
 
 #### How it works
 - When Allowlist is updated: 
-    - If Gate does not exist, it will create it
     - If Gate has rules for multiple namespaces, propagate backend Secret to them
 - MAW parses Allowlist and uses it as source of truth when determining how to mutate a Pod on creation:
     - Mutation adds new Volume & VolumeMount at `/` because that's the only path guaranteed to exist in every Pod
