@@ -1,13 +1,18 @@
 # Problem Description
-Apps often have prerequisite steps that must be done before they can be deployed, with one of the most common ones being to create a Secret containing a password, token, certificate, or other type of credential that it can use to talk to some other service that it depends on. Often times app owners don't really care what these secrets are, just that they exist so the app can run. This project aims to make this process a little easier, to be able to declaratively manage these steps such that they can be "deployed" just like the app is, with the ultimate goal of making the app able to be deployed in one step.
+There are two problems this tool aims to solve:
+1. Grant a way for apps owned by devs to gain access to secrets and configurations owned by admins.
+2. Automatically generate values for these secrets and configurations and be able to rotate them.
 
 # Goal
-Make a tool which creates the kind of Secret objects that commonly precede application deployments in a declarative way and stores them in the cluster.
+It will solve these problems in these ways:
+1. Allowlist object describes the logic to be used by the MutatingAdmissionWebhook on Pod admission, i.e. which namespaces Secrets must be mirrored to and which Pods must be mutated (and how) in order to consume the Secret.
+2. All API types must be able to generate and rotate their values in the backing Secret object.
 
 # MVP Goals
 1. Create and implement a specification which defines and executes some common secret creation prerequisite steps which apps depend on for deployment ("generators for gates"):
     - Passwords
     - SSH Keys
+    - SelfSignedTLSBundle
 2. Mechanism for admins to determine which apps are allowed to access certain values:
     - Allowlist
 3. Mechanism for apps to gain access to these values:
