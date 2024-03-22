@@ -9,7 +9,7 @@ It will solve these problems in these ways:
 2. All API types must be able to generate and rotate their values in the backing Secret object.
 
 # MVP Goals
-1. Create and implement a specification which defines and executes some common secret creation prerequisite steps which apps depend on for deployment ("generators for gates"):
+1. A set of types which automatically generate values for themselves on creation ("generators for gates"):
     - Passwords
     - SSH Keys
     - SelfSignedTLSBundle
