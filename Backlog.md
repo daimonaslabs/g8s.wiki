@@ -4,3 +4,4 @@
 - Two-step install script:
     1. Install controller
     2. Install webhook
+- Testing setup which works anywhere (WSL or Linux)
