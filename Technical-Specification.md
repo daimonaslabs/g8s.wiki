@@ -23,19 +23,17 @@ This is the technical specification for K8s objects.
 ### Allowlist
 ```
 ---
-gate1:
-  - namespaces:
-      test:
-        - kind: deployment
-          name: name1
-          containers:
-            - one
-      other:
-        - kind: deployment
-          name: name1
-          containers:
-            - one
-gate2:
+logins:
+  - name: root
+    targets:
+      - namespace: myapp
+        kind: deployment
+        name: foo
+        containers:
+          - one
+selfsignedtlsbundles:
+  ...
+sshkeypairs:
   ...
 ```
 #### Backing types
