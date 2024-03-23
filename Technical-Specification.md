@@ -22,7 +22,6 @@ This is the technical specification for K8s objects.
 ## Admin-facing types
 ### Allowlist
 ```
----
 logins:
   - name: root
     targets:
