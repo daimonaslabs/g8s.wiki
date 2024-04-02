@@ -26,8 +26,8 @@ logins:
   - name: root
     targets:
       - namespace: myapp
-        kind: deployment
-        name: foo
+        ownerKind: deployment
+        ownerName: foo
         containers:
           - one
 selfsignedtlsbundles:
