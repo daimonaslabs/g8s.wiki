@@ -46,6 +46,14 @@ sshkeypairs:
     - Create ClusterRoleBinding to bind ClusterRole to ServiceAccount defined in Pod Spec
 
 # Future types?
+#### PGPKey
+```
+- name
+- entityname
+- address
+- email
+```
+
 #### ExistingSecret
 ```
 - name
@@ -67,12 +75,4 @@ sshkeypairs:
 ```
 - name
 - hostname
-```
-
-#### PGPKey
-```
-- name
-- entityname
-- address
-- email
 ```
