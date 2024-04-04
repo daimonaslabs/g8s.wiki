@@ -3,7 +3,8 @@
 3. Two-step install script:
     1. Install controller
     2. Install webhook
-4. Testing setup which works anywhere (WSL or Linux)
-5. Add `Validity` field for each g8s type and implement logic to automatically rotate 15 days before expiration
+4. Add `Validity` field for each g8s type and implement logic to automatically rotate 15 days before expiration
     - NotBefore
     - NotAfter
+5. Testing setup which works anywhere (WSL or Linux)
+ 
