@@ -1,5 +1,5 @@
 ### To reach MVP:
-1. Install script
+1. Uninstall script
 2. README
 
 ### After MVP (unordered):
