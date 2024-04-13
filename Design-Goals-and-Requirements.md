@@ -10,18 +10,17 @@ It will solve these problems in these ways:
 
 # MVP Goals
 1. A set of types which automatically generate values for themselves on creation ("generators for gates"):
-    - Passwords
-    - SSH Keys
+    - Login
+    - SSHKeyPair
     - SelfSignedTLSBundle
 2. Mechanism for admins to determine which apps are allowed to access certain values:
     - Allowlist
 3. Mechanism for apps to gain access to these values:
     - Gates:
       - Secret
-      - ClusterRole
     - Allowlist:
       - MutatingAdmissionWebhook
-      - ClusterRoleBinding
+      - ValidatingAdmissionWebhook
 
 # Technical Requirements
 1. Written in Go
