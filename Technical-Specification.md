@@ -38,8 +38,11 @@ data:
 ### SSHKeyPair
 ##### Spec
 ```
-- bitSize: int # only used if keytype == 'rsa'
-- keyType: string # one of 'rsa' or 'ed25519'
+# optional; only used if keytype == 'rsa'
+- bitSize: int
+
+# one of 'rsa' or 'ed25519'
+- keyType: string 
 ```
 
 ##### Backend Secret Values
@@ -60,6 +63,7 @@ logins:
         selector:
           matchLabels:
             app: my-app
+        # optional; if not specified, all containers are matched
         containers:
           - one
 selfsignedtlsbundles:
