@@ -1,6 +1,8 @@
-This is the technical specification for K8s objects.
+This is the technical specification for g8s' CRDs, meant to be read by humans.
+
 ## User-facing types
 ### Login
+##### Spec
 ```
 - username: string
 - password:
@@ -8,22 +10,45 @@ This is the technical specification for K8s objects.
     characterSet: string
 ```
 
+##### Backend Secret Values
+```
+type: kubernetes.io/basic-auth
+data:
+  - username: string
+  - password: string
+```
+
 ### SelfSignedTLSBundle
+##### Spec
 ```
 - appName: string
 - sans:
   - string
 ```
 
+##### Backend Secret Values
+```
+type: g8s.io/self-signed-tls-bundle
+data:
+  - key.pem: string
+  - cert.pem: string
+  - cacert.pem: string
+```
+
 ### SSHKeyPair
+##### Spec
 ```
 - bitSize: int # only used if keytype == 'rsa'
 - keyType: string # one of 'rsa' or 'ed25519'
 ```
 
-#### Backing types
-* Secret to store value
-* Secret to store history
+##### Backend Secret Values
+```
+type: g8s.io/ssh-key-pair
+data:
+  - ssh.pub: string
+  - ssh.key: string
+```
 
 ## Admin-facing types
 ### Allowlist
