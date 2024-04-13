@@ -44,6 +44,11 @@ sshkeypairs:
 ```
 
 # Future types?
+#### Generic
+```
+- data
+```
+
 #### PGPKey
 ```
 - name
@@ -52,7 +57,8 @@ sshkeypairs:
 - email
 ```
 
-#### Generic
+#### APIKey
 ```
-- data
+- keyName
+- serviceName
 ```
