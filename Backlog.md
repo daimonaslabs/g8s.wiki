@@ -1,6 +1,6 @@
 ### To reach MVP:
 1. Uninstall script
-2. README
+2. README (GitHub and DockerHub)
 
 ### After MVP (unordered):
 
