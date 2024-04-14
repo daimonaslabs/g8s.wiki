@@ -71,23 +71,3 @@ selfsignedtlsbundles:
 sshkeypairs:
   ...
 ```
-
-# Future types?
-#### Generic
-```
-- data
-```
-
-#### PGPKey
-```
-- name
-- entityName
-- address
-- email
-```
-
-#### APIKey
-```
-- keyName
-- serviceName
-```
